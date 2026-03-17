@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "servers": [
+    {
+      "name": "local",
+      "host": "localhost",
+      "port": 8888,
+      "protocol": "http"
+    }
+  ]
+}
